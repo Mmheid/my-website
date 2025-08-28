@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Products</title>
+<style>
+  /* Global Styles */
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+    color: #333;
+  }
+  a {
+    text-decoration: none;
+  }
+
+  /* Header */
+  header {
+    background: #0caaff;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    animation: fadeInDown 1s ease-out;
+  }
+  header p {
+    font-size: 1.2rem;
+    animation: fadeInDown 1.5s ease-out;
+  }
+
+  /* Hero Section */
+  .hero {
+    background: linear-gradient(135deg,#599afa,#2288db);
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+  }
+  .hero h2 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1s ease-out;
+  }
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    animation: fadeInUp 1.5s ease-out;
+  }
+  .hero a {
+    display: inline-block;
+    padding: 0.75rem 2rem;
+    background: white;
+    color: #ae00ffcc;
+    border-radius: 8px;
+    font-weight: bold;
+    animation: fadeInUp 2s ease-out;
+    transition: background 0.3s, color 0.3s;
+  }
+  .hero a:hover {
+    background: #0c5bf8;
+    color: white;
+  }
+
+  /* Container */
+  .container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem;
+  }
+
+  /* Product Grid */
+  .products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+  .product-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  }
+  .product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  .product-card h3 {
+    margin: 1rem 0 0.5rem 0;
+  }
+  .product-card p {
+    padding: 0 1rem 1rem 1rem;
+    font-size: 0.95rem;
+  }
+  .product-card a {
+    display: inline-block;
+    margin-bottom: 1rem;
+    padding: 0.5rem 1.5rem;
+    background: #0559f6;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background 0.3s;
+  }
+  .product-card a:hover {
+    background: #02f1ad;
+  }
+
+  /* Footer */
+  footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  /* Animations */
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My Products</h1>
+  <p>High-quality items handpicked for you</p>
+</header>
+
+<section class="hero">
+  <h2>Featured Products</h2>
+  <p>Discover the best of our collection. Responsive, clean, and ready to impress.</p>
+  <a href="#products">Shop Now</a>
+</section>
+
+<div class="container">
+  <div class="products" id="products">
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200" alt="Product 1">
+      <h3>Product 1</h3>
+      <p>Short description of Product 1. High quality and value.</p>
+      <a href="#">Buy Now</a>
+    </div>
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200" alt="Product 2">
+      <h3>Product 2</h3>
+      <p>Short description of Product 2. Perfect for everyday use.</p>
+      <a href="#">Buy Now</a>
+    </div>
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200" alt="Product 3">
+      <h3>Product 3</h3>
+      <p>Short description of Product 3. Stylish and affordable.</p>
+      <a href="#">Buy Now</a>
+    </div>
+    <div class="product-card">
+      <img src="https://via.placeholder.com/300x200" alt="Product 4">
+      <h3>Product 4</h3>
+      <p>Short description of Product 4. Best-seller item with top reviews.</p>
+      <a href="#">Buy Now</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Contact: <a href="mailto:you@example.com" style="color:white;">you@example.com</a></p>
+  <p>© 2025 My Products</p>
+</footer>
+
+</body>
+</html>
